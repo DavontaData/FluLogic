@@ -1,4 +1,4 @@
-# 🩺 FluLogic
+# FluLogic
 ## An Interactive Fuzzy Logic-Based Symptom Assessment System
 
  **[Launch FluLogic Application](https://flulogic-zscgrtrgdvcmhciksz4qqx.streamlit.app/)**
