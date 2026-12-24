@@ -1,6 +1,7 @@
 # FluLogic
 ## An Interactive Fuzzy Logic-Based Symptom Assessment System
 
+Streamlit App;ication:
  **[Launch FluLogic Application](https://flulogic-zscgrtrgdvcmhciksz4qqx.streamlit.app/)**
 
 FluLogic is an interactive, Python-based clinical decision-support prototype that applies fuzzy logic to evaluate reported flu-like symptom severity. The application uses a Mamdani fuzzy inference system, predefined membership functions, and IF-THEN rules to generate an overall symptom assessment score.
